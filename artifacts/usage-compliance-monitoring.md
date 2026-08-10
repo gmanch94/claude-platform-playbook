@@ -2,7 +2,7 @@
 
 *How a CISO / compliance officer / IT admin actually watches Claude usage across the org, proves it to an auditor, and feeds it to the SOC — without letting it drift into staff surveillance.*
 
-> `© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.` Facts graded **[H]** primary-doc / **[M]** reputable-secondary / **[?]** uncertain. This is not legal advice.
+> `© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.` Facts graded **[H]** primary-doc / **[M]** reputable-secondary / **[?]** uncertain. This is not legal advice.
 
 ---
 
@@ -177,4 +177,4 @@ An unanswered question here is a known gap, not a detail.
 
 **Cross-references:** [`legal-hold-ediscovery-runbook.md`](legal-hold-ediscovery-runbook.md) (the eDiscovery / legal-hold operational deep-dive — §5 here routes into it) · [`governance-overlay.md`](governance-overlay.md) (compliance posture — the policy this operationalizes) · [`token-budget-governance.md`](token-budget-governance.md) (the cost plane) · [`agent-observability-guide.md`](agent-observability-guide.md) (your-apps telemetry, the sibling monitoring artifact) · [`workforce-change-guide.md`](workforce-change-guide.md) + [`value-realization-guide.md`](value-realization-guide.md) (the surveillance boundary this must honor) · [`incident-response-runbook.md`](incident-response-runbook.md) (where alerts route) · [`enterprise-deployment-guide.md`](enterprise-deployment-guide.md) (the AWS-route plane caveat) · [`enterprise-data-boundaries.html`](enterprise-data-boundaries.html) (what crosses the boundary per feature).
 
-`© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.`
+`© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.`

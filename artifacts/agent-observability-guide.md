@@ -1,6 +1,6 @@
 # Agent Observability Guide — Day-2 Telemetry for Claude Workloads
 
-**As of 2026-07.** Pin to current surface — refresh monthly.
+**As of 2026-08.** Pin to current surface — refresh monthly.
 
 [`eval-starter-pack.md`](eval-starter-pack.md) gates quality *before* ship. [`incident-response-runbook.md`](incident-response-runbook.md) fires *after* something burns — and each of its five incident classes lists "symptoms" that, in most deployments, nothing actually watches for. This guide is the layer between them: the telemetry schema, the golden signals, and an alert table that routes each signal to the incident class it predicts. **A symptom list nobody instruments is a post-mortem template.**
 
@@ -84,4 +84,4 @@ The routing that turns the incident runbook's symptom lists into detection rules
 
 **Cross-references:** [`incident-response-runbook.md`](incident-response-runbook.md) (where alerts route) · [`eval-starter-pack.md`](eval-starter-pack.md) (the rubrics the judge reuses) · [`token-budget-governance.md`](token-budget-governance.md) (cost signals' consumer) · [`value-realization-guide.md`](value-realization-guide.md) (the monthly rollup) · [`agentic-threat-model.md`](agentic-threat-model.md) (detection for the threat side) · [`governance-overlay.md`](governance-overlay.md) + [`hooks-starter-pack.md`](hooks-starter-pack.md) (the PII boundary and the scrub).
 
-© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.

@@ -75,7 +75,7 @@
 <div class="wrap">
   <a href="../" style="display:inline-block;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:#c2622d;text-decoration:none;margin:0 0 12px;opacity:.85">Claude Platform Playbook</a>
   <header>
-    <h1>Enterprise Data Boundaries <span class="asof">As of 2026-07</span></h1>
+    <h1>Enterprise Data Boundaries <span class="asof">As of 2026-08</span></h1>
     <div class="sub">Per-feature trust-zone diagrams for a Claude <strong>Enterprise</strong> deployment — where data crosses, where it's processed, where it's stored, and what the BAA covers. For CISOs, security architects, and compliance leads. Every boundary claim traces to <a href="governance-overlay.html">governance-overlay.md</a> (the source of truth); verify at <a href="https://privacy.claude.com">privacy.claude.com</a>.</div>
   </header>
 
@@ -1028,7 +1028,7 @@
         <text class="sub" x="642" y="366" text-anchor="middle">not covered &#10007;</text>
       </svg>
     </div>
-    <div class="bites"><b>Where it bites:</b> an org buys "Enterprise + Claude Code," assumes the whole seat is HIPAA-covered, and an engineer runs PHI through Claude Code &#8594; breach. <b>Coverage &#8800; billing.</b> Two look-alikes to keep apart: <b>"file creation &amp; code execution"</b> (a feature inside chat) <em>is</em> covered; <b>"Claude Code"</b> (the agent) is <em>not</em> — same words, opposite verdict. PHI must stay in <b>message content only</b> — never in schema keys, enum / const / pattern values. To get Claude Code covered, contact your account team (not automatic). As of 2026-07 — coverage expands; confirm current scope at signing.</div>
+    <div class="bites"><b>Where it bites:</b> an org buys "Enterprise + Claude Code," assumes the whole seat is HIPAA-covered, and an engineer runs PHI through Claude Code &#8594; breach. <b>Coverage &#8800; billing.</b> Two look-alikes to keep apart: <b>"file creation &amp; code execution"</b> (a feature inside chat) <em>is</em> covered; <b>"Claude Code"</b> (the agent) is <em>not</em> — same words, opposite verdict. PHI must stay in <b>message content only</b> — never in schema keys, enum / const / pattern values. To get Claude Code covered, contact your account team (not automatic). <b>Update 2026-08-10:</b> the BAA article now lists three Claude Code modes &#8212; CLI via 1P API console, CLI via Enterprise OAuth, and Desktop <em>local</em> mode &#8212; as &#8220;Eligible only with ZDR enabled (for qualified accounts)&#8221;; Desktop remote mode, Web, Code Review, Code Security, Computer Use and Remote Control remain not covered. The platform HIPAA-readiness doc still says Claude Code is not covered under HIPAA readiness, so the two sources disagree &#8212; treat as unresolved and get it in writing. Coverage expands; confirm current scope at signing.</div>
     <div class="companions">Trace: <a href="governance-overlay.html">governance-overlay.md</a> §4 (BAA covered / not-covered lists); sources: <a href="https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans">support.claude.com HIPAA-ready Enterprise</a> + <a href="https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers">privacy.claude.com BAA</a>.</div>
   </div>
 
@@ -1072,7 +1072,7 @@
   </div>
 
   <footer>
-    © gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at <a href="https://www.anthropic.com">anthropic.com</a>.<br>
+    © gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at <a href="https://www.anthropic.com">anthropic.com</a>.<br>
     Diagrams are boundary sketches, not a contract. The BAA's covered-feature tables and your signed agreement govern — verify at <a href="https://privacy.claude.com">privacy.claude.com</a> and <a href="https://trust.anthropic.com">trust.anthropic.com</a>.
   </footer>
 </div>

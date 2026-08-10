@@ -1,6 +1,6 @@
 # Service Accounts & Non-Human Identity on the Claude Platform
 
-**As of 2026-07.** Pin to current surface — refresh monthly.
+**As of 2026-08.** Pin to current surface — refresh monthly.
 
 The concept "service account" is referenced across four artifacts — [`claude-code-enterprise-config.md`](claude-code-enterprise-config.md) §5.1 wires up Workload Identity Federation, [`enterprise-workspaces-guide.html`](enterprise-workspaces-guide.html) lays out the credential axis, [`agentic-threat-model.md`](agentic-threat-model.md) treats over-scoped agency, [`token-budget-governance.md`](token-budget-governance.md) relies on per-workload attribution — but it's *defined* in none of them. This is the concept anchor. The decision it frames is not "should we use service accounts" but: **for each automated path into Claude, does it authenticate as a person or as a machine — and who can attribute, scope, and revoke that identity.**
 
@@ -109,4 +109,4 @@ Once a workload has its own machine identity, five decisions govern it. Each has
 
 **Cross-references:** [`claude-code-enterprise-config.md`](claude-code-enterprise-config.md) §5.1 (WIF setup · `setup-token` central-control · identity & credential storage) · [`enterprise-workspaces-guide.html`](enterprise-workspaces-guide.html) (the credential-axis matrix — the map this page is the concept for) · [`enterprise-deployment-guide.md`](enterprise-deployment-guide.md) (one key set per workspace; hyperscaler IAM environments) · [`agentic-threat-model.md`](agentic-threat-model.md) (excessive agency · confused-deputy) · [`token-budget-governance.md`](token-budget-governance.md) (per-workload attribution + caps) · [`usage-compliance-monitoring.md`](usage-compliance-monitoring.md) (Admin / Analytics / Compliance API keys) · [`governance-overlay.md`](governance-overlay.md) (data-flow · no-train · ZDR · never asserted here) · [`docs/feature-inventory.md`](../docs/feature-inventory.md) (Workload Identity Federation · workspace-key · Admin-API rows).
 
-© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.

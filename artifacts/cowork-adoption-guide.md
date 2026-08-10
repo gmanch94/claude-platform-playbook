@@ -1,6 +1,6 @@
 # Claude Cowork Adoption Guide — rolling out agentic knowledge work
 
-**As of 2026-07.** Pinned to the current Cowork surface. Refresh monthly with [`../docs/feature-inventory.md`](../docs/feature-inventory.md). All product facts cite primary sources — verify at [support.claude.com](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) before committing budget or policy.
+**As of 2026-08.** Pinned to the current Cowork surface. Refresh monthly with [`../docs/feature-inventory.md`](../docs/feature-inventory.md). All product facts cite primary sources — verify at [support.claude.com](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) before committing budget or policy.
 
 A per-surface rollout guide for **Claude Cowork** — the desktop agent that takes a goal and returns a finished deliverable by working across your local files and apps. This is the everyday knowledge-work rollout guide; [`claude-code-adoption-guide.md`](claude-code-adoption-guide.md) is its software-development counterpart. For the platform-wide 90-day arc, see [`adoption-playbook.md`](adoption-playbook.md); for where Cowork sits against the other surfaces, see [`surface-rollout-matrix.md`](surface-rollout-matrix.md).
 

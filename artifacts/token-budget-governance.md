@@ -1,6 +1,6 @@
 # Token Budget Governance — Caps, Attribution, Chargeback
 
-**As of 2026-07.** Pin to current surface — refresh monthly.
+**As of 2026-08.** Pin to current surface — refresh monthly.
 
 [`cost-calculator.html`](cost-calculator.html) tells you what the spend *should* be. This guide is the discipline that keeps the actual bill inside it: who owns the budget, where the caps live, when alerts fire, and how showback graduates to chargeback. It exists because of one recurring failure the [`maturity-model.md`](maturity-model.md) L2 gate already names: **cost gates wired ($/task, $/day) — not invoice-discovered.**
 
@@ -82,4 +82,4 @@ When actuals diverge from forecast, the cause is one of four — in order of how
 
 **Cross-references:** [`cost-calculator.html`](cost-calculator.html) (sizing) · [`subscription-selection-guide.md`](subscription-selection-guide.md) (seat-vs-API split) · [`model-selection-guide.md`](model-selection-guide.md) (mix policy) · [`agent-observability-guide.md`](agent-observability-guide.md) (the telemetry feeding this) · [`value-realization-guide.md`](value-realization-guide.md) (the value side of the same review) · [`docs/feature-inventory.md`](../docs/feature-inventory.md) (Admin API, workspaces, service tiers rows).
 
-© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.

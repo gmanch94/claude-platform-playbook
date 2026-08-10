@@ -141,4 +141,4 @@ The test for which tier: ***can this be undone quietly if it's wrong?*** Yes →
 
 ---
 
-© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.

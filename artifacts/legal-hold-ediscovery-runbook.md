@@ -1,6 +1,6 @@
 # Claude Legal-Hold & eDiscovery Runbook
 
-**As of 2026-07.** Not model-specific — this is a platform-governance runbook. Companion to [`usage-compliance-monitoring.md`](usage-compliance-monitoring.md) (the admin monitoring planes + credential mechanics this relies on) and [`governance-overlay.md`](governance-overlay.md) (retention + ZDR policy depth). **Visual companion:** [`legal-hold-ediscovery-flow.html`](legal-hold-ediscovery-flow.html) — the fork + the 7-step spine at a glance. Facts graded **[H]** primary-doc / **[M]** reputable-secondary / **[inf]** inferred / **[?]** uncertain.
+**As of 2026-08.** Not model-specific — this is a platform-governance runbook. Companion to [`usage-compliance-monitoring.md`](usage-compliance-monitoring.md) (the admin monitoring planes + credential mechanics this relies on) and [`governance-overlay.md`](governance-overlay.md) (retention + ZDR policy depth). **Visual companion:** [`legal-hold-ediscovery-flow.html`](legal-hold-ediscovery-flow.html) — the fork + the 7-step spine at a glance. Facts graded **[H]** primary-doc / **[M]** reputable-secondary / **[inf]** inferred / **[?]** uncertain.
 
 > **⚠ This is platform mechanics, not legal advice.** It tells you what the Claude platform can and cannot *preserve, retrieve, and produce* — not what your duty to preserve is, what counts as responsive, or how to run a matter. Every step below is "what the platform does"; the legal decisions (scope of hold, what's discoverable, spoliation exposure) belong to counsel. Get legal + records sign-off before acting on any of it.
 
@@ -210,4 +210,4 @@ These are **not documented** as of the source verification (usage-compliance-mon
 
 **Cross-references:** [`usage-compliance-monitoring.md`](usage-compliance-monitoring.md) (the admin planes, credential mechanics, SOC wiring, and purpose-limitation line this runbook relies on — §2.3 Compliance API, §5 DLP/eDiscovery, §6 the surveillance boundary) · [`governance-overlay.md`](governance-overlay.md) (retention + ZDR *policy* depth — the posture this operationalizes) · [`incident-response-runbook.md`](incident-response-runbook.md) (the reactive sibling — this is its legal-request analog) · [`enterprise-data-boundaries.html`](enterprise-data-boundaries.html) (what content crosses the boundary per feature) · [`procurement-pack.md`](procurement-pack.md) (DPA/BAA at signing) · [`legal-hold-ediscovery-flow.html`](legal-hold-ediscovery-flow.html) (the one-glance visual companion to this runbook).
 
-`© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com. Not legal advice.`
+`© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com. Not legal advice.`
