@@ -192,11 +192,11 @@ You triage bugs in THIS order. Do not skip steps.
 
 ## 5. Doc refresh (find stale references)
 
-**When to use.** Run as a scheduled background task or when an engineer asks "is the README still right?" Walks the repo's docs, flags references to functions, files, or commands that no longer exist.
+**When to use.** Run as a scheduled routine or when an engineer asks "is the README still right?" Walks the repo's docs, flags references to functions, files, or commands that no longer exist.
 
 **Failure mode.** Skill flags every typo as drift. Mitigate by scoping to **structural** references (paths, function names, command flags) not prose.
 
-**Owner archetype.** Docs-conscious engineer or DX team. Run monthly via background tasks (see Phase 3 of adoption guide).
+**Owner archetype.** Docs-conscious engineer or DX team. Run monthly via a scheduled routine (see Phase 3 of adoption guide — the surface is a research preview, so keep a manual fallback).
 
 ```markdown
 ---
