@@ -261,9 +261,11 @@ For headless mode:
 - All tool calls audited
 - Cost cap per run
 
-### Background tasks / scheduled routines
+### Scheduled routines (research preview)
 
-For recurring work (weekly sweep, on-cadence reports), use scheduled tasks rather than letting an engineer remember to run it. Useful patterns:
+⚠ **Status changed under this section.** What this repo previously logged as "background tasks" no longer exists as a documented Claude Code feature; the successor is [routines](https://code.claude.com/docs/en/routines), and it opens: "Routines are in research preview. Behavior, limits, and the API surface may change." Its `/fire` endpoint ships behind an `anthropic-beta` header. Treat everything below as a **pilot pattern, not a Phase-3 dependency** — don't make a compliance or reporting obligation depend on a preview surface, and re-check the status before you do.
+
+For recurring work (weekly sweep, on-cadence reports), a routine beats letting an engineer remember to run it. Useful patterns:
 - Stale-flag cleanup (find feature flags whose graduation date passed; open removal PRs)
 - Dependency bump audit
 - Test flakiness report
