@@ -1,6 +1,6 @@
 # Claude Model Selection Guide
 
-**As of 2026-07.** Pinned to Opus 5 / Sonnet 5 / Haiku 4.5. Refresh monthly with [`../docs/feature-inventory.md`](../docs/feature-inventory.md).
+**As of 2026-08.** Pinned to Opus 5 / Sonnet 5 / Haiku 4.5. Refresh monthly with [`../docs/feature-inventory.md`](../docs/feature-inventory.md).
 
 > **The decision upstream of everything else.** Before the feature-decision-matrix, before the cost-calculator, there is one question: *which model tier fits this task?* Getting it wrong costs money (over-tiering) or quality (under-tiering). This guide answers it in four questions.
 
@@ -152,4 +152,4 @@ Thinking-on-by-default is **the 5-series behavior, not an Opus 5 quirk** — Son
 
 ---
 
-`© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.`
+`© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.`

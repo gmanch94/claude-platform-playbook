@@ -171,4 +171,4 @@ This guide **asserts no coverage of its own.** The actual posture — what's BAA
 
 ---
 
-© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify Cowork availability + governance at support.claude.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify Cowork availability + governance at support.claude.com.

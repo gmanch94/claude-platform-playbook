@@ -1,6 +1,6 @@
 # Value Realization Guide — Renew, Expand, or Kill
 
-**As of 2026-07.** Pin to current surface — refresh monthly.
+**As of 2026-08.** Pin to current surface — refresh monthly.
 
 [`adoption-playbook.md`](adoption-playbook.md) hands off at Day 90. [`roi-worksheet.html`](roi-worksheet.html) *projected* the value before you started. This guide is what receives the handoff: how to measure what actually happened, compare it to the projection, and make the decision the sponsor will schedule whether or not you're ready for it — **renew, expand, or kill**.
 
@@ -94,4 +94,4 @@ Bands are **illustrative starting points** — set your own before the first rev
 
 **Cross-references:** [`roi-worksheet.html`](roi-worksheet.html) (the projection this audits) · [`adoption-playbook.md`](adoption-playbook.md) (the 90-day arc that hands off here) · [`agent-observability-guide.md`](agent-observability-guide.md) (the telemetry that feeds this) · [`token-budget-governance.md`](token-budget-governance.md) (the cost side of the same review) · [`workforce-change-guide.md`](workforce-change-guide.md) (the measurement boundary) · [`docs/feature-inventory.md`](../docs/feature-inventory.md) (Usage & Cost Admin API row).
 
-© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.

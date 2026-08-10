@@ -22,4 +22,4 @@ The system-card sweep landed the findings that **change a decision** in five fil
 
 ---
 
-`© gmanch94 · CC-BY-4.0 · As of 2026-07.`
+`© gmanch94 · CC-BY-4.0 · As of 2026-08.`

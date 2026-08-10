@@ -1,6 +1,6 @@
 # Enterprise Deployment Guide — Tenancy, Environments & Workspace Topology
 
-**As of 2026-07.** Pin to current surface — refresh monthly.
+**As of 2026-08.** Pin to current surface — refresh monthly.
 
 [`operating-model-guide.md`](operating-model-guide.md) decides *who owns* Claude; [`procurement-pack.md`](procurement-pack.md) decides *how you buy* it. This guide is the third enterprise-setup decision: *how you lay it out* — the tenancy reality, the prod/non-prod environment split, and the workspace topology underneath both. It doesn't invent new controls; it assembles the ones already scattered across the token-budget, eval, deprecation, governance, and procurement artifacts into the deployment-topology decision an architect actually makes.
 
@@ -153,4 +153,4 @@ Stated as questions to confirm directly — never asserted here:
 
 **Cross-references:** [`operating-model-guide.md`](operating-model-guide.md) (who owns it) · [`procurement-pack.md`](procurement-pack.md) (how you buy it + §4 hyperscaler paths) · [`token-budget-governance.md`](token-budget-governance.md) (the workspace/budget ladder + caps) · [`eval-starter-pack.md`](eval-starter-pack.md) (the promotion gate) · [`model-deprecation-runbook.md`](model-deprecation-runbook.md) (staged cutover) · [`governance-overlay.md`](governance-overlay.md) + [`enterprise-data-boundaries.html`](enterprise-data-boundaries.html) (per-environment governance posture) · [`agent-observability-guide.md`](agent-observability-guide.md) (env-tagged telemetry) · [`maturity-model.md`](maturity-model.md) (the L2 gate) · [`enterprise-workspaces-guide.html`](enterprise-workspaces-guide.html) (the workspace what/why/how deep-dive) · [`docs/feature-inventory.md`](../docs/feature-inventory.md) (Console workspaces row).
 
-© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.

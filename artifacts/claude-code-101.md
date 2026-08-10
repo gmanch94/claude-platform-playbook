@@ -339,4 +339,4 @@ For org-level budgets and alerts, [`token-budget-governance.md`](token-budget-go
 
 ---
 
-© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.

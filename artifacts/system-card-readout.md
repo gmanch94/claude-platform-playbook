@@ -1,6 +1,6 @@
 # Reading a Claude System Card — the executive readout
 
-**As of 2026-07.** Worked instance: Claude Opus 5 (system card dated 2026-07-24). Pin to current surface — refresh on each model release.
+**As of 2026-08.** Worked instance: Claude Opus 5 (system card dated 2026-07-24). Pin to current surface — refresh on each model release.
 
 Anthropic publishes a **system card** with every model. It is the only place several governance facts exist — the risk determination and protection tier, what the model is newly permitted or forbidden to do, how well it resists having your agents hijacked, and how its honesty profile moved. None of that appears in the launch blog, the pricing page, or the platform docs.
 
@@ -131,4 +131,4 @@ A readout that ends in "noted" was not worth writing. Each row below is a decisi
 
 ---
 
-`© gmanch94 · CC-BY-4.0 · As of 2026-07. Platform mechanics and vendor disclosures — not legal advice. Verify pricing/models at anthropic.com.`
+`© gmanch94 · CC-BY-4.0 · As of 2026-08. Platform mechanics and vendor disclosures — not legal advice. Verify pricing/models at anthropic.com.`

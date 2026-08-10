@@ -1,6 +1,6 @@
 # Model Deprecation Runbook — The Planned Migration Path
 
-**As of 2026-07.** Pin to current surface — refresh monthly.
+**As of 2026-08.** Pin to current surface — refresh monthly.
 
 [`incident-response-runbook.md`](incident-response-runbook.md) names model deprecation as incident class #2 — the *reactive* path, for when a retirement catches you unprepared. This runbook is the *planned* path that keeps class #2 from ever firing. If you're reading this mid-incident, go there; come back after.
 
@@ -70,4 +70,4 @@ Owner labels below are operational shorthands, mapped to the [`operating-model-g
 
 **Cross-references:** [`incident-response-runbook.md`](incident-response-runbook.md) (if it already broke) · [`eval-starter-pack.md`](eval-starter-pack.md) (the certification gate) · [`model-selection-guide.md`](model-selection-guide.md) (successor tiering) · [`cost-calculator.html`](cost-calculator.html) + [`token-budget-governance.md`](token-budget-governance.md) (the money) · [`agent-observability-guide.md`](agent-observability-guide.md) (cutover signals) · [`exit-portability-memo.md`](exit-portability-memo.md) (the same discipline at cross-vendor scale).
 
-© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.

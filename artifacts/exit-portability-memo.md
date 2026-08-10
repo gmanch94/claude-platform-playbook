@@ -1,6 +1,6 @@
 # Exit & Portability Memo — What Leaving Claude Would Actually Cost
 
-**As of 2026-07.** Pin to current surface — refresh monthly.
+**As of 2026-08.** Pin to current surface — refresh monthly.
 
 Procurement asks it in every enterprise review: *"what if we need to leave?"* [`procurement-pack.md`](procurement-pack.md) answers the sign-side questions; this memo answers the term-side one — component by component, what ports as-is, what ports with rework, what doesn't, and the cheap decisions in week 1 that keep exit viable without sabotaging adoption.
 
@@ -62,4 +62,4 @@ Total cost of the five: near zero. That's the point — the cheap version of exi
 
 **Cross-references:** [`procurement-pack.md`](procurement-pack.md) (sign-side asks) · [`build-vs-buy-worksheet.html`](build-vs-buy-worksheet.html) (the decision this hedges) · [`governance-overlay.md`](governance-overlay.md) (retention + vendor concentration) · [`model-deprecation-runbook.md`](model-deprecation-runbook.md) (the same discipline, same-vendor scale) · [`reference-architectures.html`](reference-architectures.html) (gateway pattern).
 
-© gmanch94 · CC-BY-4.0 · As of 2026-07. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.
