@@ -63,6 +63,10 @@ Read `docs/feature-inventory.md`. For every artifact path listed in the `Used in
 
 Also check the "Last verified" date at the top of feature-inventory.md. If it's more than 35 days before today, flag as **OVERDUE** (monthly refresh is late).
 
+**Then run `node scripts/check-row-freshness.mjs`** — the deterministic row-level guard, and the one that matters more than the "Last verified" line above. It ages **every** dated row in the file against a 30-day window, with a 365-day ceiling for rows that declare themselves unverifiable (`` `[?]` `` in the As-of cell plus a stated reason). Report its output verbatim; exit 1 is a hard finding. **Always surface its exempt roster even on a pass** — those rows are carried, not verified, and a parked row that stops being mentioned is one that has gone invisible.
+
+⚠ **The file-level "Last verified" line is an average presented as a floor.** A refresh that reads some rows and skips others still bumps it, and the skipped rows then look covered. Never grade this file's freshness from that line alone — three sessions in a row did, and three times rows sat months stale behind a one-week-old stamp.
+
 Report:
 
 ```
@@ -85,7 +89,7 @@ Read the `## Product surfaces (Claude.ai apps)` table in `docs/feature-inventory
 Use a **14-day** window here — tighter than the 35-day inventory window in step 4, because these move fast. For each row read its **Status** (GA / beta / preview), **plan gate**, **BAA** note (the Governance-flag column), **As-of**, and **Doc anchor**. Then:
 
 - **DUE** — if the top-of-file "Last verified" date is more than **14 days** before today, flag *every* product-surface row for re-verification: re-check Status / plan gate / BAA against each row's Doc anchor (`support.claude.com` / `privacy.claude.com`).
-- **STALE** — flag any individual row whose **As-of** month is older than the "Last verified" month (that row was skipped in the last refresh).
+- **STALE** — flag any individual row whose **As-of** month is older than the "Last verified" month (that row was skipped in the last refresh). **Keep doing this by hand here even though step 4 now runs a script** — the two rules are complements, not duplicates. `check-row-freshness.mjs` is the *absolute* rot ceiling (has anything gone unread for months?) and reads a month-only stamp generously, so a row stamped last month passes it. This rule is *relative* to the file's own claim, so it catches same-month drift a day count cannot. It is what caught these rows on 2026-07-25 and again on 2026-08-10 — the second time on four rows the day-count audit had excluded from its own window.
 - **DRIFT** — consistency check: any surface marked **GA** in this table must NOT still be grouped under "beta" in the `BAA (HIPAA workloads)` row (~line 130) or in `governance-overlay.md §4`. Flag the contradiction (this is the exact shape of the 2026-06-29 miss).
 
 Report:
@@ -146,6 +150,7 @@ Print a single consolidated block:
 STAMPS        X ok  Y stale
 MODEL PINS    X ok  Y wrong  Z floating
 INVENTORY     last verified N days ago  X missing refs
+ROW FRESHNESS X verified in 30d · Y declared-exempt · Z past window   (node scripts/check-row-freshness.mjs)
 PRODUCT SURF  X ok  Y due/stale  Z drift
 URLS          X ok  Y broken  (sampled Z of N)
 COUNTS        N artifacts · all refs agree  (or: K mismatched)
@@ -155,6 +160,7 @@ Action needed:
   [ ] /bump-as-of              — Y files have stale stamps
   [ ] Fix model pins manually  — Y occurrences in Z files
   [ ] Update feature-inventory — N days since last verify
+  [ ] Read Z stale rows against their anchors — node scripts/check-row-freshness.mjs (do NOT clear it by exempting)
   [ ] Re-verify product surfaces — Y rows past 14-day window, Z status-drift
   [ ] Fix broken URLs          — Y links returning non-200
   [ ] Fix artifact count       — a stated count ≠ artifacts/ (node scripts/check-counts.mjs)
