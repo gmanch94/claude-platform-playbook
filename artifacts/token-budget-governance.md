@@ -1,6 +1,6 @@
 # Token Budget Governance — Caps, Attribution, Chargeback
 
-**As of 2026-08.** Pin to current surface — refresh monthly.
+**As of 2026-09.** Pin to current surface — refresh monthly.
 
 [`cost-calculator.html`](cost-calculator.html) tells you what the spend *should* be. This guide is the discipline that keeps the actual bill inside it: who owns the budget, where the caps live, when alerts fire, and how showback graduates to chargeback. It exists because of one recurring failure the [`maturity-model.md`](maturity-model.md) L2 gate already names: **cost gates wired ($/task, $/day) — not invoice-discovered.**
 
@@ -47,7 +47,7 @@ Unit-economics levers the budget owner should demand before granting a budget in
 |---|---|---|
 | **Prompt caching** | Cache reads ≈ 10% of input price; 60–80% steady-state reduction vs naive use on cache-shaped workloads | High-volume workloads with stable system prompts / shared context ([`data-advisory.md`](data-advisory.md) cache-eligibility shape) |
 | **Batch API** | ≈ 50% off all rates | Anything that tolerates async turnaround |
-| **Tier mix** | Haiku ≈ 3× cheaper than Sonnet at standard rates (≈ 2× during Sonnet 5's introductory pricing through 2026-08-31), ≈ 5× vs Opus | Route by task difficulty per [`model-selection-guide.md`](model-selection-guide.md); cascade pattern |
+| **Tier mix** | Haiku ≈ 3× cheaper than Sonnet 4.6 at standard rates; ≈ 2× cheaper than Sonnet 5, whose $2/$10 introductory rate became the **permanent** standard price (the scheduled 2026-09-01 increase to $3/$15 was cancelled) | Route by task difficulty per [`model-selection-guide.md`](model-selection-guide.md); cascade pattern |
 | **Priority tier** | **Closed to new purchase (2026-07)** — existing capacity commitments run to contract end; new guaranteed capacity is contact-sales, and it's unsupported on Sonnet 5. No longer a self-serve lever | Only orgs with an existing commitment; otherwise n/a |
 
 **Budget-increase protocol:** no workload gets more budget until it shows its lever usage. "We need 2× budget" with 0% cache hit rate on a cacheable workload is an engineering request wearing a finance costume.
@@ -82,4 +82,4 @@ When actuals diverge from forecast, the cause is one of four — in order of how
 
 **Cross-references:** [`cost-calculator.html`](cost-calculator.html) (sizing) · [`subscription-selection-guide.md`](subscription-selection-guide.md) (seat-vs-API split) · [`model-selection-guide.md`](model-selection-guide.md) (mix policy) · [`agent-observability-guide.md`](agent-observability-guide.md) (the telemetry feeding this) · [`value-realization-guide.md`](value-realization-guide.md) (the value side of the same review) · [`docs/feature-inventory.md`](../docs/feature-inventory.md) (Admin API, workspaces, service tiers rows).
 
-© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-09. Verify pricing/models at anthropic.com.
