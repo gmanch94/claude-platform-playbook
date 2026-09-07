@@ -1,6 +1,6 @@
 # Claude Cowork Adoption Guide — rolling out agentic knowledge work
 
-**As of 2026-08.** Pinned to the current Cowork surface. Refresh monthly with [`../docs/feature-inventory.md`](../docs/feature-inventory.md). All product facts cite primary sources — verify at [support.claude.com](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) before committing budget or policy.
+**As of 2026-09.** Pinned to the current Cowork surface. Refresh monthly with [`../docs/feature-inventory.md`](../docs/feature-inventory.md). All product facts cite primary sources — verify at [support.claude.com](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) before committing budget or policy.
 
 A per-surface rollout guide for **Claude Cowork** — the desktop agent that takes a goal and returns a finished deliverable by working across your local files and apps. This is the everyday knowledge-work rollout guide; [`claude-code-adoption-guide.md`](claude-code-adoption-guide.md) is its software-development counterpart. For the platform-wide 90-day arc, see [`adoption-playbook.md`](adoption-playbook.md); for where Cowork sits against the other surfaces, see [`surface-rollout-matrix.md`](surface-rollout-matrix.md).
 
@@ -51,9 +51,9 @@ Because Cowork takes real actions on a real machine, *someone* must own the answ
 | Requirement | Detail | Source |
 |---|---|---|
 | **Plan** | Paid only — Pro, Max, Team, Enterprise. No Free. | [H] support.claude.com |
-| **App** | Desktop (macOS/Windows, latest version) required for local-file/browser/computer use; **web (claude.ai) + mobile in beta**, now on Max/Team/Enterprise (expanded from Max-only 2026-08-03; Team on-by-default, Enterprise off-by-default). Session runs remotely. | [H] support.claude.com; [M] Team/Ent expansion, see footer note |
+| **App** | Desktop (macOS/Windows, latest version) required for local-file/browser/computer use; **web (claude.ai) + mobile in beta**, available directly on **Pro/Max/Team**, and on **Enterprise where an admin has enabled it** (cloud-execution default: Team on-by-default, Enterprise off-by-default — a *separate* browser-use toggle follows the same Team-on / Enterprise-off pattern but auto-enables on Enterprise 2026-09-10). Session runs remotely. | [H] support.claude.com; [M] plan-gate + toggle detail, see footer note |
 | **Connectivity** | Active internet required for the whole session. | [H] support.claude.com |
-| **Mobile** | Full Cowork **in beta on iOS/Android** across Max/Team/Enterprise; reaches your remote session but **no local-file access without the desktop app**. | [H] support.claude.com; [M] Team/Ent expansion |
+| **Mobile** | Full Cowork **in beta on iOS/Android**, directly on Pro/Max/Team and on Enterprise where an admin has enabled it; reaches your remote session but **no local-file access without the desktop app**. | [H] support.claude.com; [M] plan-gate detail, see footer note |
 | **BAA / residency** | Not covered by BAA; treat as out-of-scope for PHI and residency-bound data. | [H] privacy.claude.com |
 
 ---
@@ -140,6 +140,6 @@ Pick a baseline in Phase 0 so Phase 3 has evidence:
 
 ---
 
-`© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify Cowork availability + governance at support.claude.com.`
+`© gmanch94 · CC-BY-4.0 · As of 2026-09. Verify Cowork availability + governance at support.claude.com.`
 
-**[M] note (2026-08-03):** the Team/Enterprise web-mobile expansion above was corroborated via WebSearch (a matching support-article title + press coverage), not a direct primary-source fetch — `support.claude.com` was proxy-blocked in the session that made this update. Re-confirm directly at the next monthly refresh.
+**[M] note (2026-08-03, updated 2026-09-07):** the Team/Enterprise web-mobile expansion was corroborated via WebSearch (a matching support-article title + press coverage), not a direct primary-source fetch — `support.claude.com` was proxy-blocked in both sessions that touched this row. The 2026-09-07 pass refined the plan-gate language (Pro is explicitly named for web/mobile beta; Enterprise access is admin-gated rather than a blanket grant) and added the separate browser-use toggle's 2026-09-10 Enterprise auto-enable date — still `[M]`, same blocker. Also new this pass: Anthropic extended Compliance API coverage to Cowork (desktop/web/mobile) ~2026-08-26, per a Claude blog post — `[M]`, same blocker. Re-confirm all of the above directly at the next monthly refresh with working egress to `support.claude.com`.

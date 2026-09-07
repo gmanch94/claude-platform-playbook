@@ -83,7 +83,7 @@
 <div class="wrap">
   <a class="home" href="../">Claude Platform Playbook</a>
   <header>
-    <h1>Claude Enterprise Architecture <span class="asof">As of 2026-08</span></h1>
+    <h1>Claude Enterprise Architecture <span class="asof">As of 2026-09</span></h1>
     <div class="sub">The full Claude platform feature surface an <strong>Enterprise</strong> organization can deploy — access &amp; identity, human + developer surfaces, capabilities, models, deployment paths, and the governance spine that runs through all of them. A <em>feature-surface map</em>, not a data-flow diagram. Every box is grounded in <a href="../docs/feature-inventory.html">feature-inventory.md</a> (the source of truth); status tags (GA / beta / preview) are current as of the stamp. Verify surface + governance at <a href="https://platform.claude.com/docs/en">platform.claude.com</a> before committing.</div>
   </header>
 
@@ -174,8 +174,8 @@
           <div class="subchip" title="Server-side live web search tool.">Web search (server-side) <span class="tag ga">GA</span></div>
           <div class="subchip" title="Server-side sandboxed code execution.">Code execution (server-side) <span class="tag ga">GA</span></div>
           <div class="subchip" title="Grounded citations tying output back to source spans.">Citations <span class="tag ga">GA</span></div>
-          <div class="subchip" title="Beta — Claude operates a computer (screen, mouse, keyboard). Sandboxing and governance are the customer's responsibility.">Computer use 2.0 <span class="tag beta">beta</span></div>
-          <div class="subchip" title="Beta — upload files and reference them across requests.">Files API <span class="tag beta">beta</span></div>
+          <div class="subchip" title="GA (graduated 2026-08-19, no beta header) — Claude operates a computer (screen, mouse, keyboard). Sandboxing and governance are the customer's responsibility.">Computer use 2.0 <span class="tag ga">GA</span></div>
+          <div class="subchip" title="GA (graduated 2026-08-19, no beta header) — upload files and reference them across requests.">Files API <span class="tag ga">GA</span></div>
           <div class="subchip" title="Persistent memory across turns and sessions. Generally available on the Messages API &#8212; no beta header required.">Memory tool <span class="tag ga">GA</span></div>
         </div>
       </div>
@@ -197,7 +197,7 @@
       <div class="chips">
         <div class="chip" title="Frontier reasoning and long-horizon agentic work. $10 in / $50 out per MTok (about 2x Opus) — validate the quality delta in eval first. Not ZDR-eligible (30-day retention)."><div class="cn">Fable 5 <span class="tag ga">GA</span></div><div class="cd">frontier reasoning · $10/$50 · <strong>not ZDR-eligible</strong> (30-day retention)</div></div>
         <div class="chip" title="Top deployable model (launched 2026-07-24). $5 in / $25 out — same price as Opus 4.8. Thinking ON by default; effort is the depth control (low/medium/high/xhigh/max). Rejects non-default temperature, top_p, top_k (HTTP 400)."><div class="cn">Opus 5 <span class="tag ga">GA</span></div><div class="cd">top deployable · $5/$25 · thinking on by default · effort-controlled</div></div>
-        <div class="chip" title="Workhorse — near-Opus quality at lower price. $2/$10 intro through 2026-08-31, then $3/$15. Updated tokenizer maps the same input to about 1.0 to 1.35x more tokens."><div class="cn">Sonnet 5 <span class="tag ga">GA</span></div><div class="cd">workhorse · $2/$10 intro → $3/$15 · updated tokenizer</div></div>
+        <div class="chip" title="Workhorse — near-Opus quality at lower price. $2/$10 per MTok — the introductory rate is now the permanent standard price (the scheduled 2026-09-01 increase to $3/$15 was cancelled). Updated tokenizer maps the same input to about 1.0 to 1.35x more tokens."><div class="cn">Sonnet 5 <span class="tag ga">GA</span></div><div class="cd">workhorse · $2/$10 (standing) · updated tokenizer</div></div>
         <div class="chip" title="Fast and cheap ($1 in / $5 out). Triage, batch, high-volume. About 3x cheaper than Sonnet."><div class="cn">Haiku 4.5 <span class="tag ga">GA</span></div><div class="cd">fast · $1/$5 · triage + batch</div></div>
         <div class="chip dot" title="Invite-only (Project Glasswing). Not generally usable — informational."><div class="cn">Mythos 5 <span class="tag prev">invite-only</span></div><div class="cd">Project Glasswing — not generally usable</div></div>
       </div>
@@ -239,7 +239,7 @@
 
   <footer>
     <div class="src"><strong>How to use this map:</strong> pick a surface, trace down to the capabilities and model it needs, choose a deployment path, then confirm every governance cell for that surface before real data flows. Companion decisions: <a href="enterprise-deployment-guide.html">enterprise-deployment-guide.html</a> (tenancy + prod/non-prod topology) · <a href="model-selection-guide.html">model-selection-guide.html</a> (which model tier) · <a href="feature-decision-matrix.html">feature-decision-matrix.html</a> (which feature for which pattern) · <a href="subscription-selection-guide.html">subscription-selection-guide.html</a> (which plan) · <a href="reference-architectures.html">reference-architectures.html</a> (how the pieces wire into patterns).</div>
-    <div>© gmanch94 · CC-BY-4.0 · As of 2026-08. Feature status is a snapshot — verify at <a href="https://platform.claude.com/docs/en">platform.claude.com</a> and source-of-truth <a href="../docs/feature-inventory.html">feature-inventory.md</a>. Verify pricing/models at anthropic.com.</div>
+    <div>© gmanch94 · CC-BY-4.0 · As of 2026-09. Feature status is a snapshot — verify at <a href="https://platform.claude.com/docs/en">platform.claude.com</a> and source-of-truth <a href="../docs/feature-inventory.html">feature-inventory.md</a>. Verify pricing/models at anthropic.com.</div>
   </footer>
 </div>
 </body>

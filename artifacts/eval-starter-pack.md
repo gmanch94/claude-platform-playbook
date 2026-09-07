@@ -1,6 +1,6 @@
 # Claude Eval Starter Pack
 
-**As of 2026-08.** Pin to current model surface (Opus 5 / Sonnet 5 / Haiku 4.5). Companion to [`adoption-playbook.md`](adoption-playbook.md) (Weeks 5–8 guardrails) and [`claude-code-adoption-guide.md`](claude-code-adoption-guide.md) (Phase 3 governance). See [`../docs/feature-inventory.md`](../docs/feature-inventory.md) for canonical feature surface.
+**As of 2026-09.** Pin to current model surface (Opus 5 / Sonnet 5 / Haiku 4.5). Companion to [`adoption-playbook.md`](adoption-playbook.md) (Weeks 5–8 guardrails) and [`claude-code-adoption-guide.md`](claude-code-adoption-guide.md) (Phase 3 governance). See [`../docs/feature-inventory.md`](../docs/feature-inventory.md) for canonical feature surface.
 
 Eight evaluation templates an engineering or COE lead can drop into CI on day one. Each eval is framed by **decision** first (what regression it catches, what it costs, who owns it) — the eval body is last, because eval mechanics are the cheapest part to build and the most expensive part to govern.
 
@@ -16,7 +16,7 @@ If you ship even half of these in CI, you defuse the most common scaling failure
 2. **30–80 examples per eval to start.** Enough to be statistically meaningful for binary pass/fail; small enough to keep CI under 10 minutes. Grow to 200–500 only when the eval is proven valuable.
 3. **One owner per eval.** Without an owner, evalsets rot inside a quarter — same failure mode as Skills. Name in the eval's metadata.
 4. **Block deploys on critical evals; advisory on everything else.** Trying to make every eval blocking creates eval-bypass culture. See "Blocking vs advisory" below.
-5. **Run cheaply.** Use [Batch API](https://docs.claude.com/en/docs/build-with-claude/batch-processing) (50% off) for nightly full runs and [Code execution tool](https://docs.claude.com/en/docs/agents-and-tools/tool-use/code-execution-tool) to host the runner if you don't want to maintain infrastructure. A full 500-example eval suite on Sonnet 5 with caching runs under $5 in batch mode (same $3/$15 standard pricing as 4.6).
+5. **Run cheaply.** Use [Batch API](https://docs.claude.com/en/docs/build-with-claude/batch-processing) (50% off) for nightly full runs and [Code execution tool](https://docs.claude.com/en/docs/agents-and-tools/tool-use/code-execution-tool) to host the runner if you don't want to maintain infrastructure. A full 500-example eval suite on Sonnet 5 with caching runs under $5 in batch mode ($2/$10 per MTok — Sonnet 5's introductory rate, made permanent as of 2026-09-01, below Sonnet 4.6's $3/$15).
 
 > **Pin the model — and check whether fallbacks are on (new 2026-07-24).** An eval result describes *the model that served the request*. Anthropic's **automatic fallbacks** (beta) route a request the safety classifiers flag on Opus 5 / Fable 5 to a different model instead of returning blocked — **on by default in claude.ai, Claude Code, and Cowork (falling back to Opus 4.8); opt-in on the API** ([`../docs/feature-inventory.md`](../docs/feature-inventory.md)). If you run evals through Claude Code rather than the raw API, **you are already in the default-on case.** That is useful in production and **corrosive in an evalset**: a run where some requests silently answered from a different model produces a pass rate that belongs to no single model, and the refusal/adversarial suites below are exactly the ones whose inputs trip classifiers most. **Run evals with fallbacks off, or record the served model per example and report per-model.** *Failure mode if ignored:* an eval goes green, the certified model never ran the hard cases, and the regression you built the suite to catch ships anyway.
 
@@ -457,4 +457,4 @@ When in doubt: start advisory, promote to blocking after 60 days of stable signa
 
 ---
 
-`© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify Batch API + Code execution surface at docs.claude.com.`
+`© gmanch94 · CC-BY-4.0 · As of 2026-09. Verify Batch API + Code execution surface at docs.claude.com.`

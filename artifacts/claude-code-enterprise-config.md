@@ -277,7 +277,7 @@ Caveat: sandboxing has real friction — some tools need an `excludedCommands` e
 
 #### Your policy is scoped to a shell, and there are two
 
-Every rule in Template A that starts `Bash(` covers **one** of Claude Code's two shell tools. There is a separate **`PowerShell` tool** with its own rule namespace, and the way it becomes available is what makes this a policy problem rather than a footnote: it is **auto-enabled on Windows without Git Bash**, on a progressive rollout on Windows *with* Git Bash, and opt-in on Linux/macOS/WSL. An org that never chose it can have it. `[H — tools-reference#powershell-tool]`
+Every rule in Template A that starts `Bash(` covers **one** of Claude Code's two shell tools. There is a separate **`PowerShell` tool** with its own rule namespace, and the way it becomes available is what makes this a policy problem rather than a footnote: it is **auto-enabled on Windows without Git Bash**; on Windows *with* Git Bash it is **on by default for claude.ai and Console accounts** (as of 2026-09, corrected from an earlier "progressive rollout" framing — `CLAUDE_CODE_USE_POWERSHELL_TOOL` still gates it for Bedrock/GCP/Foundry sessions); opt-in on Linux/macOS/WSL. An org that never chose it can have it. `[H — tools-reference#powershell-tool]`
 
 That lands hardest on the fleet with the least protection elsewhere: **native Windows has no sandbox at all**, so permission rules are the whole perimeter there — and a `Bash(`-only policy leaves half of it unwritten.
 
@@ -712,4 +712,4 @@ Sequenced against the broader surface plan in [`surface-rollout-matrix.md`](surf
 
 ---
 
-© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.
+© gmanch94 · CC-BY-4.0 · As of 2026-09. Verify pricing/models at anthropic.com.

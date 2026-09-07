@@ -2,7 +2,7 @@
 
 Executive-grade decision tools for AI transformation **on the Claude platform**. Built for CIOs, CDOs, CTOs, and CHROs sizing Claude adoption — and architects defending the choice to leadership.
 
-> **As of 2026-08.** Pricing, model versions, and feature surface change. Verify at [anthropic.com](https://www.anthropic.com) and [platform.claude.com](https://platform.claude.com/docs/en) before final decisions.
+> **As of 2026-09.** Pricing, model versions, and feature surface change. Verify at [anthropic.com](https://www.anthropic.com) and [platform.claude.com](https://platform.claude.com/docs/en) before final decisions.
 
 > **On the web?** The visual home page — **[gmanch94.github.io/claude-platform-playbook](https://gmanch94.github.io/claude-platform-playbook/)** — is the fastest way in: the artifacts laid out as a journey (evaluate → decide → pilot → scale → operate) with role/type filters and search. This README is the full reference index (role-by-role map + complete catalog below).
 
@@ -178,7 +178,7 @@ Or fork the repo, customize for your org, host wherever you want.
 - Model versions pinned (Sonnet 5, Haiku 4.x, Opus 4.x) — never "latest"
 - All technical claims cite [platform.claude.com](https://platform.claude.com/docs/en) by URL + as-of date (docs.claude.com redirects to platform.claude.com)
 - No reproducing Anthropic marketing copy verbatim — paraphrase + cite
-- Footer pattern on every artifact: `© gmanch94 · CC-BY-4.0 · As of 2026-08. Verify pricing/models at anthropic.com.`
+- Footer pattern on every artifact: `© gmanch94 · CC-BY-4.0 · As of 2026-09. Verify pricing/models at anthropic.com.`
 - Monthly refresh discipline (scheduled remote agent, first Monday) — pricing/model surface drifts fast
 
 ---
@@ -194,4 +194,4 @@ Or fork the repo, customize for your org, host wherever you want.
 
 [CC-BY-4.0](LICENSE) — free to share, adapt, and reuse with attribution.
 
-`© gmanch94 · CC-BY-4.0 · As of 2026-08.`
+`© gmanch94 · CC-BY-4.0 · As of 2026-09.`
